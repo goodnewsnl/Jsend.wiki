@@ -1,4 +1,3 @@
-# API
 **JSend 2** has a simple and concise API to setup your JSON requests.
 
 ## Methods
