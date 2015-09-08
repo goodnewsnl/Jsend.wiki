@@ -41,5 +41,7 @@ Due to the way Promises work, you _cannot_ chain multiple requests. For each new
 
 As this JSend.js release is a complete rewrite and uses Promises and some ES5 methods, older browsers need to have these features polyfilled. Using an ES5 polyfill, like [ES5 shim](https://github.com/es-shims/es5-shim), and a Promise polyfill, like [NPO](https://github.com/getify/native-promise-only), support for IE 8-11 can be added because they don't support Promises. I have not tested all older browsers with these polyfills, though they _should_ work. 
 
-## Bug / issues
+## Bugs / issues / feature requests
 If JSend.js doesn't work as expected, please refer to the browser compatibility table above. If it doesn't work out of the box, you could need a polyfill. If it still doesn't work after adding the polyfill(s), it's most likely an issue with the polyfill rather than with JSend.js. But do give me a heads up if you feel the issue lies with JSend.js. In that case, [file a bug report](https://github.com/e-sites/Jsend/issues).
+
+If you would like to have a feature added, use the same link as above and propose your feature. Optionally, you could add a pull request with the added feature so it can be reviewed and merged.
