@@ -1,4 +1,3 @@
-# How to use
 You can use JSend.js in a couple of ways. JSend.js has 4 API methods. One main `.request()` method, and three aliases for `.get()`, `.post()` and `.jsonp()` which alias the `type` property of the config. But more of that in the [API](https://github.com/e-sites/Jsend/wiki/API) documentation.
 
 ## Setting up a request
