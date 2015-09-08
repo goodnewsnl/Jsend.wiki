@@ -30,6 +30,8 @@ JSend
     .catch(errorHandler); // And finally handle an error if it has occurred in one of the previous callbacks
 ```
 
+Due to the way Promises work, you _cannot_ chain multiple requests. For each new request, fire a new `JSend.request()` method.
+
 ## Browser compatibility
 * Safari 7.1+
 * Firefox 29+
