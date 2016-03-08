@@ -5,8 +5,7 @@ JSend allows you to configure several options when firing a request. The `.reque
 
 How to fire a basic AJAX GET request:
 ```js
-JSend
-    .request({
+JSend.request({
         type: 'get', // Sets up an AJAX GET request
         url: '/foo/bar', // URL to fetch from
         data: 'foo=bar&baz=123' // Data to send with request
@@ -15,14 +14,12 @@ JSend
 
 The JSend API methods *always* return a Promise. These Promises can be handled in two ways according to the Promise spec:
 ```js
-JSend
-    .request(config) // Calls the request with the request config
+JSend.request(config) // Calls the request with the request config
     .then(successHandler, errorHandler); // In case you only need one .then() call, add one success and one error callback
 
 // OR
 
-JSend
-    .request(config)
+JSend.request(config)
     .then(successHandler1) // In case you need more .then() calls.
     .then(successHandler2) // This allows you to manipulate the data through various callbacks
     .then(successHandler3) 
@@ -36,7 +33,7 @@ Due to the way Promises work, you _cannot_ chain multiple requests. For each new
 * Firefox 29+
 * Chrome 33+
 * MS Edge
-* IE 8-11 (with ES5 / Promise polyfill)
+* IE 8-11 (with ES5 and Promise polyfill)
 
 As this JSend.js release is a complete rewrite and uses Promises and some ES5 methods, older browsers need to have these features polyfilled. Using an ES5 polyfill, like [ES5 shim](https://github.com/es-shims/es5-shim), and a Promise polyfill, like [NPO](https://github.com/getify/native-promise-only), support for IE 8-11 can be added because they don't support Promises. I have not tested all older browsers with these polyfills, though they _should_ work. 
 
